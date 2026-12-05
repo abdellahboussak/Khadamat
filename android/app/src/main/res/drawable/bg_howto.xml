@@ -1,0 +1,11 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : bg_howto.xml
+ Description : Fond vert fonce de la carte "Comment ca marche ?"
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/primary_dark" />
+    <corners android:radius="16dp" />
+</shape>

@@ -1,0 +1,13 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : chip_choice.xml
+ Description : Puce de choix (categorie ou tri) creee par le code
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<com.google.android.material.chip.Chip xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/App.Chip"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:checkable="true"
+    android:textSize="13sp" />

@@ -1,0 +1,13 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : ic_launcher_round.xml
+ Description : Icône adaptative de l'application
+ Responsable(s) :
+ - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/primary" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+</adaptive-icon>

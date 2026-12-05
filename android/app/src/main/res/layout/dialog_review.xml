@@ -1,0 +1,35 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : dialog_review.xml
+ Description : Contenu de la boite de dialogue d'evaluation (note de 1 a 5 et commentaire)
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+    <RatingBar
+        android:id="@+id/ratingBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:rating="5"
+        android:stepSize="1" />
+
+    <EditText
+            android:layout_marginTop="10dp"
+        android:id="@+id/etComment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_review_comment"
+        android:inputType="textMultiLine|textCapSentences"
+        android:maxLength="500"
+        android:minLines="2"
+        android:textColor="@color/text_primary" />
+</LinearLayout>

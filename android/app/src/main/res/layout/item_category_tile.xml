@@ -1,0 +1,36 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : item_category_tile.xml
+ Description : Carte d'une categorie avec son illustration
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="88dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="8dp"
+    android:background="@drawable/bg_category_tile"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <ImageView
+        android:id="@+id/ivCategory"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/tvCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+</LinearLayout>

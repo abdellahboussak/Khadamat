@@ -1,0 +1,17 @@
+# Projet : KHADAMAT
+# Fichier : application-test.yml
+# Description : Profil des tests d'integration (base MySQL dediee khadamat_test)
+# Responsable(s) :
+# - BOUSSAK Abdellah
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:mysql://localhost:3306/khadamat_test?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=UTF-8&allowPublicKeyRetrieval=true&useSSL=false}
+    username: ${TEST_DB_USER:root}
+    password: ${TEST_DB_PASSWORD:}
+khadamat:
+  security:
+    cin-key: test-cin-key-test-cin-key-123456
+  jobs:
+    enabled: false
+  jwt:
+    secret: test-secret-test-secret-test-secret-123456

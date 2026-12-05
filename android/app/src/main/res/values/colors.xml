@@ -1,0 +1,38 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : colors.xml
+ Description : Palette de couleurs de l'application
+ Responsable(s) :
+ - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#0E7C66</color>
+    <color name="primary_dark">#0A5A4A</color>
+    <color name="accent">#FFB020</color>
+
+    <color name="background">#F4F7F6</color>
+    <color name="text_primary">#17211F</color>
+    <color name="text_secondary">#5F6F6B</color>
+    <color name="stroke">#D9E2DF</color>
+    <color name="error">#D32F2F</color>
+    <color name="success">#2E9E6B</color>
+
+    <!-- Statuts de reservation -->
+    <color name="st_pending">#E08A00</color>
+    <color name="st_accepted">#1B7F5C</color>
+    <color name="st_progress">#1976D2</color>
+    <color name="st_completed">#388E3C</color>
+    <color name="st_cancelled">#9E9E9E</color>
+
+    <color name="primary_light">#D7EFE8</color>
+    <color name="verdict_good">#2E9E6B</color>
+    <color name="verdict_fair">#4F7CAC</color>
+    <color name="verdict_high">#D9822B</color>
+    <color name="nav_inactive">#8A9794</color>
+    <color name="error_light">#FDECEC</color>
+</resources>

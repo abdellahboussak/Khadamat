@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.log
+.env
+firebase-service-account*.json
+uploads/

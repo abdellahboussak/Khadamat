@@ -1,0 +1,13 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : chip_text.xml
+ Description : Couleur du texte des puces (selectionnee : blanc)
+ Responsable(s) :
+ -  - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/white" android:state_checked="true" />
+    <item android:color="@color/primary_dark" />
+</selector>

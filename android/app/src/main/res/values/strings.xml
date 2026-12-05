@@ -1,0 +1,340 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : strings.xml
+ Description : Textes de l'application (en français)
+ Responsable(s) :
+ - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<resources>
+    <string name="app_name">Khadamat</string>
+
+    <!-- Titres des écrans (ActionBar) -->
+    <string name="title_login">Connexion</string>
+    <string name="title_service_search">Recherche de service</string>
+    <string name="title_booking">Demandes de service</string>
+
+    <!-- Boutons communs -->
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_create_account">Créer un compte</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="btn_accept">Accepter</string>
+    <string name="btn_refuse">Refuser</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="btn_yes">Oui</string>
+    <string name="btn_no">Non</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Champs communs -->
+    <string name="label_email">Email</string>
+    <string name="label_password">Mot de passe</string>
+    <string name="label_nom">Nom</string>
+    <string name="label_prenom">Prénom</string>
+    <string name="label_telephone">Téléphone</string>
+
+    <!-- Rôles -->
+    <string name="role_client">Client</string>
+    <string name="role_prestataire">Prestataire</string>
+
+    <!-- Menus -->
+    <string name="menu_logout">Déconnexion</string>
+    <string name="menu_about">À propos</string>
+    <string name="dialog_about_title">À propos de Khadamat</string>
+    <string name="dialog_about_message">Khadamat met en relation des clients avec des prestataires de services à domicile (plomberie, électricité, ménage, réparation).\n\nGroupe G8 : EL OUALI Ahmed, BOUSSAK Abdellah, BOUSSAK Abderrahman.</string>
+
+    <!-- LoginActivity -->
+    <string name="login_subtitle">Vos services à domicile, en quelques clics</string>
+    <string name="login_no_account">Pas encore de compte ?</string>
+    <string name="msg_login_empty">Veuillez saisir votre email ou nom d\'utilisateur</string>
+
+    <!-- RegisterActivity -->
+    <string name="register_title">Créer un compte</string>
+    <string name="register_type_label">Type de compte :</string>
+    <string name="msg_fields_empty">Veuillez remplir tous les champs obligatoires</string>
+    <string name="msg_email_invalid">Adresse email invalide</string>
+    <string name="msg_register_success">Compte créé avec succès !</string>
+
+    <!-- ServiceSearchActivity -->
+    <string name="cat_all">Toutes les catégories</string>
+    <string name="btn_pick_date">Choisir la date</string>
+    <string name="date_chosen">Date : %1$s</string>
+    <string name="btn_request_service">Demander ce service</string>
+    <string name="msg_select_date">Veuillez choisir la date</string>
+    <string name="dialog_request_title">Confirmer la demande</string>
+
+    <!-- BookingConfirmationActivity -->
+    <string name="status_pending">En attente</string>
+    <string name="status_accepted">Acceptée</string>
+    <string name="status_refused">Refusée</string>
+
+    <!-- Erreurs du serveur (ErrorMapper) -->
+    <string name="err_network">Impossible de joindre le serveur. Vérifiez votre connexion.</string>
+    <string name="err_unauthorized">Session expirée. Veuillez vous reconnecter.</string>
+    <string name="err_invalid_credentials">Email ou mot de passe incorrect.</string>
+    <string name="err_account_locked">Trop de tentatives. Réessayez dans quelques minutes.</string>
+    <string name="err_account_suspended">Ce compte est suspendu. Contactez le support.</string>
+    <string name="err_email_used">Cette adresse email est déjà utilisée.</string>
+    <string name="err_phone_used">Ce numéro de téléphone est déjà utilisé.</string>
+    <string name="err_weak_password">Mot de passe trop faible : 8 caractères minimum avec au moins une lettre et un chiffre.</string>
+    <string name="err_city_required">La ville est obligatoire pour un professionnel.</string>
+    <string name="err_validation">Certaines données saisies sont invalides (vérifiez le téléphone : 06XXXXXXXX).</string>
+    <string name="err_forbidden">Action non autorisée.</string>
+    <string name="err_not_found">Élément introuvable.</string>
+    <string name="err_category_invalid">Cette catégorie n\'est pas disponible.</string>
+    <string name="err_price_range">Le prix maximum doit être supérieur ou égal au prix minimum.</string>
+    <string name="err_generic">Une erreur est survenue. Réessayez plus tard.</string>
+
+    <!-- Connexion / inscription (suite) -->
+    <string name="msg_password_empty">Veuillez saisir votre mot de passe</string>
+    <string name="msg_admin_web_only">Les administrateurs utilisent le tableau de bord web.</string>
+    <string name="hint_register_password">Mot de passe (8 caractères, lettre + chiffre)</string>
+    <string name="hint_register_password_confirm">Confirmer le mot de passe</string>
+    <string name="hint_register_city">Ville</string>
+    <string name="hint_register_business">Nom commercial (facultatif)</string>
+    <string name="register_pro_hint">La CIN, les certificats et la photo seront demandés lors de la vérification de votre profil.</string>
+    <string name="msg_password_mismatch">Les mots de passe ne correspondent pas</string>
+
+    <!-- Recherche et fiche professionnel -->
+    <string name="btn_load_more">Voir plus</string>
+    <string name="search_empty">Aucun professionnel trouvé.</string>
+    <string name="rating_format">★ %1$s (%2$d avis)</string>
+    <string name="rating_none">Pas encore d\'avis</string>
+    <string name="verified_badge">✔ Vérifié</string>
+    <string name="price_from_format">À partir de %1$s MAD</string>
+    <string name="price_range_format">%1$s à %2$s MAD</string>
+    <string name="duration_format">%1$d min</string>
+    <string name="completed_format">%1$d interventions</string>
+    <string name="experience_format">%1$d ans d\'expérience</string>
+    <string name="detail_services_label">Services proposés</string>
+    <string name="slot_label">Créneaux disponibles :</string>
+    <string name="no_slots">Aucun créneau disponible ce jour-là.</string>
+    <string name="msg_pick_service">Veuillez d\'abord choisir un service</string>
+
+    <!-- Espace professionnel -->
+    <string name="title_provider_home">Espace professionnel</string>
+    <string name="title_professional_detail">Fiche du professionnel</string>
+    <string name="title_service_edit">Nouveau service</string>
+    <string name="provider_services_label">Mes services</string>
+    <string name="provider_empty">Vous n\'avez pas encore de service. Ajoutez-en un pour apparaître dans les recherches.</string>
+    <string name="provider_visible">✔ Profil vérifié : visible par les clients.</string>
+    <string name="provider_not_visible">Votre profil sera visible des clients après vérification par l\'équipe Khadamat.</string>
+    <string name="btn_add_service">Ajouter un service</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="status_active">Actif</string>
+    <string name="label_category">Catégorie :</string>
+    <string name="hint_service_title">Titre du service</string>
+    <string name="hint_service_desc">Description (facultatif)</string>
+    <string name="hint_price_min">Prix minimum (MAD)</string>
+    <string name="hint_price_max">Prix maximum (MAD), facultatif</string>
+    <string name="hint_duration">Durée (minutes)</string>
+    <string name="default_duration">60</string>
+    <string name="msg_fill_service">Veuillez remplir le titre, le prix minimum et la durée</string>
+    <string name="msg_service_saved">Service ajouté</string>
+
+    <!-- Erreurs : reservations, PIN, verification -->
+    <string name="err_slot_unavailable">Ce créneau n\'est plus disponible. Choisissez-en un autre.</string>
+    <string name="err_booking_exists">Vous avez déjà une demande en attente pour ce créneau.</string>
+    <string name="err_state_changed">Cette réservation a changé entre-temps. L\'écran a été actualisé.</string>
+    <string name="err_reason_required">Merci d\'indiquer le motif de l\'annulation.</string>
+    <string name="err_invalid_pin">Code PIN incorrect (4 chiffres).</string>
+    <string name="err_pin_locked">Trop d\'essais. Contactez le support.</string>
+    <string name="err_not_today">L\'intervention ne peut démarrer que le jour du rendez-vous.</string>
+    <string name="err_in_the_past">Ce rendez-vous est déjà passé.</string>
+    <string name="err_not_completed">Vous pouvez noter uniquement une intervention terminée.</string>
+    <string name="err_review_exists">Vous avez déjà noté cette intervention.</string>
+    <string name="err_invalid_cin">Numéro de CIN invalide (ex. AB123456).</string>
+    <string name="err_verification_not_allowed">Votre profil est déjà en cours de vérification ou vérifié.</string>
+    <string name="err_date_too_far">La réservation n\'est possible que dans les 60 prochains jours.</string>
+    <string name="err_price_invalid">Veuillez saisir un prix valide</string>
+
+    <!-- Statuts et libelles -->
+    <string name="status_in_progress">En cours</string>
+    <string name="status_completed">Terminée</string>
+    <string name="status_cancelled">Annulée</string>
+    <string name="client_label">Client : %1$s</string>
+    <string name="professional_label">Professionnel : %1$s</string>
+    <string name="price_estimated_format">Prix estimé : %1$s MAD</string>
+    <string name="price_final_format">Prix convenu : %1$s MAD</string>
+    <string name="when_format">%1$s (%2$d min)</string>
+    <string name="when_short_format">Le %1$s à %2$s</string>
+    <string name="phone_format">Téléphone : %1$s</string>
+    <string name="address_format">Adresse : %1$s</string>
+    <string name="problem_format">Problème : %1$s</string>
+    <string name="cancel_reason_format">Motif : %1$s</string>
+    <string name="cancel_expired">Demande expirée : le professionnel n\'a pas répondu à temps.</string>
+
+    <!-- Menus et listes -->
+    <string name="menu_notifications">Notifications</string>
+    <string name="menu_bookings">Mes réservations</string>
+    <string name="list_hint_mine">Suivez vos demandes de service.</string>
+    <string name="list_hint_incoming">Acceptez, refusez et suivez les demandes de vos clients.</string>
+    <string name="list_empty">Aucune réservation pour ce filtre.</string>
+    <string name="filter_all">Toutes</string>
+    <string name="filter_pending">En attente</string>
+    <string name="filter_accepted">Acceptées / en cours</string>
+    <string name="filter_completed">Terminées</string>
+    <string name="filter_cancelled">Annulées / refusées</string>
+    <string name="notifications_empty">Aucune notification.</string>
+    <string name="btn_mark_all_read">Tout marquer comme lu</string>
+    <plurals name="unread_subtitle">
+        <item quantity="one">%d notification non lue</item>
+        <item quantity="other">%d notifications non lues</item>
+    </plurals>
+
+    <!-- Formulaire de demande -->
+    <string name="booking_address_label">Où doit avoir lieu l\'intervention ?</string>
+    <string name="hint_address_line">Adresse (rue, numéro, étage)</string>
+    <string name="hint_district">Quartier (facultatif)</string>
+    <string name="hint_problem">Décrivez votre problème (facultatif)</string>
+    <string name="booking_note">Le professionnel verra seulement votre quartier et votre ville jusqu\'à ce qu\'il accepte la demande.</string>
+    <string name="btn_send_request">Envoyer la demande</string>
+    <string name="msg_address_required">Veuillez saisir l\'adresse et la ville</string>
+    <string name="msg_request_sent">Demande envoyée ! Le professionnel va vous répondre.</string>
+    <string name="dialog_send_request_message">Envoyer une demande pour « %1$s » le %2$s à %3$s ?</string>
+
+    <!-- Detail d'une reservation et actions -->
+    <string name="pin_title">Votre code PIN</string>
+    <string name="pin_hint">Donnez ce code au professionnel à son arrivée, pour démarrer l\'intervention.</string>
+    <string name="btn_cancel_request">Annuler la demande</string>
+    <string name="btn_cancel_booking">Annuler la réservation</string>
+    <string name="btn_start_intervention">Démarrer l\'intervention (code PIN)</string>
+    <string name="btn_complete">Terminer l\'intervention</string>
+    <string name="btn_rate">Noter l\'intervention</string>
+    <string name="btn_send">Envoyer</string>
+    <string name="dialog_accept_title">Accepter la demande</string>
+    <string name="hint_final_price">Prix ferme convenu (MAD)</string>
+    <string name="dialog_reject_title">Refuser la demande</string>
+    <string name="dialog_cancel_title">Annuler</string>
+    <string name="hint_reason_optional">Motif (facultatif)</string>
+    <string name="hint_reason_required">Motif (obligatoire)</string>
+    <string name="dialog_pin_title">Code PIN du client</string>
+    <string name="hint_pin">4 chiffres</string>
+    <string name="dialog_complete_title">Terminer l\'intervention</string>
+    <string name="dialog_complete_message">Confirmez-vous que l\'intervention est terminée ?</string>
+    <string name="dialog_review_title">Noter l\'intervention</string>
+    <string name="hint_review_comment">Votre commentaire (facultatif)</string>
+    <string name="msg_booking_accepted">Demande acceptée. Le client a été prévenu.</string>
+    <string name="msg_booking_rejected">Demande refusée.</string>
+    <string name="msg_booking_cancelled">Réservation annulée.</string>
+    <string name="msg_booking_started">Intervention démarrée.</string>
+    <string name="msg_booking_completed">Intervention terminée. Le client peut maintenant la noter.</string>
+    <string name="msg_review_sent">Merci pour votre avis !</string>
+    <string name="reviews_title">Avis récents :</string>
+    <string name="review_line_format">★%1$d  %2$s : %3$s</string>
+
+    <!-- Verification du professionnel -->
+    <string name="btn_verify_profile">Demander la vérification de mon profil</string>
+    <string name="dialog_verify_title">Vérification du profil</string>
+    <string name="hint_cin">Numéro de CIN (ex. AB123456)</string>
+    <string name="provider_pending">Vérification en cours : l\'équipe Khadamat examine votre demande.</string>
+    <string name="provider_rejected">Vérification refusée : consultez vos notifications, puis renvoyez votre demande.</string>
+    <string name="msg_verification_sent">Demande envoyée. Vous serez prévenu de la décision.</string>
+    <string name="title_booking_detail">Détail de la réservation</string>
+    <string name="btn_contact">Contacter</string>
+    <string name="menu_call">Appeler</string>
+    <string name="menu_copy_phone">Copier le numéro</string>
+    <string name="msg_phone_copied">Numéro copié</string>
+    <string name="err_no_dialer">Aucune application d\'appel disponible.</string>
+
+    <!-- Accueil, assistant et recherche -->
+    <string name="welcome_hello">Bonjour, %1$s</string>
+    <string name="hero_subtitle">Décrivez votre problème, on trouve le bon professionnel.</string>
+    <string name="assistant_hint">Ex. : mon robinet fuit, je veux quelqu\'un demain matin</string>
+    <string name="btn_assistant">Analyser</string>
+    <string name="assistant_found">Catégorie suggérée : %1$s</string>
+    <string name="assistant_urgent">urgent</string>
+    <string name="assistant_none">Je n\'ai pas bien compris. Essayez avec un mot précis (lampe, fuite, ménage, serrure…) ou touchez une catégorie.</string>
+    <string name="assistant_empty">Décrivez d\'abord votre problème.</string>
+    <string name="btn_locate">Autour de moi</string>
+    <string name="btn_located">Position utilisée ✔</string>
+    <string name="msg_locating">Recherche de votre position…</string>
+    <string name="msg_located">Position trouvée. Les professionnels sont classés par proximité.</string>
+    <string name="msg_location_denied">Position refusée : le classement se fait sans la distance.</string>
+    <string name="msg_location_unavailable">Position indisponible. Activez la localisation de l\'appareil.</string>
+    <string name="msg_location_saved">Votre position a été enregistrée.</string>
+    <string name="sort_smartmatch">SmartMatch</string>
+    <string name="sort_rating">Meilleure note</string>
+    <string name="sort_distance">Plus proche</string>
+    <string name="sort_price">Prix croissant</string>
+    <string name="distance_format">%1$s km</string>
+
+    <!-- SmartMatch et Prix juste -->
+    <string name="why_this_pro">Pourquoi ce professionnel ?</string>
+    <string name="score_format">%1$d%%</string>
+    <string name="score_explain">Le score SmartMatch combine 5 critères. Il ne dépend d\'aucune publicité et chaque calcul est vérifiable.</string>
+    <string name="score_line_format">%1$s : %2$s / %3$d</string>
+    <string name="score_distance">Distance</string>
+    <string name="score_availability">Disponibilité</string>
+    <string name="score_rating">Note</string>
+    <string name="score_price">Prix</string>
+    <string name="score_experience">Expérience</string>
+    <string name="verdict_good">Prix avantageux</string>
+    <string name="verdict_fair">Prix correct</string>
+    <string name="verdict_high">Prix élevé</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_bookings">Réservations</string>
+    <string name="nav_notifications">Alertes</string>
+    <string name="nav_notifications_count">Alertes (%1$d)</string>
+    <string name="nav_more">Profil</string>
+    <string name="more_language">Langue / اللغة</string>
+    <string name="title_chat">Messages</string>
+
+    <!-- Messagerie, signalement -->
+    <string name="chat_empty">Aucun message. Écrivez le premier !</string>
+    <string name="chat_hint">Votre message…</string>
+    <string name="err_chat_closed">Cette conversation est fermée.</string>
+    <string name="err_invalid_message">Message vide ou trop long.</string>
+    <string name="btn_chat">Messages</string>
+    <string name="btn_report">Signaler un problème</string>
+    <string name="dialog_report_title">Quel est le problème ?</string>
+    <string name="dialog_report_details">Détails</string>
+    <string name="hint_report_details">Expliquez en quelques mots (facultatif)</string>
+    <string name="report_no_show">Absence au rendez-vous</string>
+    <string name="report_bad_quality">Travail de mauvaise qualité</string>
+    <string name="report_price_dispute">Désaccord sur le prix</string>
+    <string name="report_inappropriate">Comportement inapproprié</string>
+    <string name="report_fraud">Fraude ou arnaque</string>
+    <string name="report_other">Autre</string>
+    <string name="msg_report_sent">Signalement envoyé. Notre équipe va l\'examiner.</string>
+
+    <!-- Suivi de réservation et espace professionnel -->
+    <string name="tl_requested">Demande envoyée</string>
+    <string name="tl_accepted">Acceptée</string>
+    <string name="tl_in_progress">En cours</string>
+    <string name="tl_completed">Terminée</string>
+    <string name="tl_done_format">✔ %1$s</string>
+    <string name="tl_todo_format">○ %1$s</string>
+    <string name="stat_services">%1$d services</string>
+    <string name="stat_rating">★ %1$s (%2$d)</string>
+    <string name="btn_set_location">Définir ma position</string>
+    <string name="btn_update_location">Mettre à jour ma position</string>
+
+    <!-- Profil -->
+    <string name="title_profile">Profil</string>
+    <string name="profile_incoming">Demandes reçues</string>
+    <string name="profile_section_account">Compte</string>
+    <string name="profile_section_prefs">Préférences et assistance</string>
+    <string name="profile_how_title">Comment ça marche ?</string>
+    <string name="profile_how_subtitle">SmartMatch et Prix juste expliqués</string>
+    <string name="profile_how_message">SmartMatch classe les professionnels sur 100 points : distance (30), disponibilité (20), note (25), prix (15) et expérience (10). Touchez « Pourquoi ce professionnel ? » pour voir le détail.\n\nPrix juste compare le tarif d\'un professionnel à la médiane de sa catégorie : avantageux, correct ou élevé.\n\nVotre avis n\'est possible qu\'après une intervention terminée, validée par votre code PIN.</string>
+    <string name="msg_position_outside_morocco">Votre position est hors du Maroc (émulateur ?). Réglez-la dans Extended controls → Location, puis réessayez.</string>
+
+    <!-- Verification d'identite par photos -->
+    <string name="title_verification">Vérification d\'identité</string>
+    <string name="verification_intro">Pour être vérifié, envoyez votre numéro de CIN, une photo de votre carte d\'identité (recto) et un selfie. L\'administrateur compare votre nom avec la carte. Les photos sont supprimées dès que la décision est prise.</string>
+    <string name="hint_card_name">Nom écrit sur la carte (ex. Ahmed El Ouali)</string>
+    <string name="label_card_photo">Photo de la carte d\'identité (recto)</string>
+    <string name="label_selfie">Selfie (votre visage)</string>
+    <string name="btn_take_photo">Prendre une photo</string>
+    <string name="btn_pick_gallery">Galerie</string>
+    <string name="btn_send_verification">Envoyer ma demande</string>
+    <string name="msg_verification_photos_missing">Ajoutez la photo de la carte et le selfie.</string>
+    <string name="msg_image_unreadable">Impossible de lire cette image.</string>
+    <string name="msg_no_camera">Aucune application photo disponible.</string>
+    <string name="err_invalid_card_name">Le nom de la carte est invalide (lettres uniquement, 3 caractères minimum).</string>
+    <string name="err_invalid_image">Photo invalide ou trop lourde (3 Mo maximum).</string>
+</resources>

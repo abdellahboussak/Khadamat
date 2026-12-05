@@ -1,0 +1,81 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : ill_electric.xml
+ Description : Illustration : electricien qui repare des cables
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#FFF3C4"
+        android:fillType="evenOdd"
+        android:pathData="M2,60a58,58 0,1,0 116,0a58,58 0,1,0 -116,0z" />
+    <path
+        android:fillColor="#37474F"
+        android:fillType="evenOdd"
+        android:pathData="M46,92 L58,92 L58,112 L46,112z M62,92 L74,92 L74,112 L62,112z" />
+    <path
+        android:fillColor="#2B2B2B"
+        android:fillType="evenOdd"
+        android:pathData="M43,112 L59,112 L59,116 L43,116z M61,112 L77,112 L77,116 L61,116z" />
+    <path
+        android:fillColor="#1E88E5"
+        android:fillType="evenOdd"
+        android:pathData="M40,62 Q40,54 48,54 L72,54 Q80,54 80,62 L80,96 L40,96z" />
+    <path
+        android:fillColor="#1E88E5"
+        android:fillType="evenOdd"
+        android:pathData="M40,60 L30,84 L37,87 L47,64z" />
+    <path
+        android:fillColor="#F2B48C"
+        android:fillType="evenOdd"
+        android:pathData="M29,86a4,4 0,1,0 8,0a4,4 0,1,0 -8,0z" />
+    <path
+        android:fillColor="#F2B48C"
+        android:fillType="evenOdd"
+        android:pathData="M48,40a12,12 0,1,0 24,0a12,12 0,1,0 -24,0z" />
+    <path
+        android:fillColor="#2B2B2B"
+        android:fillType="evenOdd"
+        android:pathData="M54.6,40a1.4,1.4 0,1,0 2.8,0a1.4,1.4 0,1,0 -2.8,0z" />
+    <path
+        android:fillColor="#2B2B2B"
+        android:fillType="evenOdd"
+        android:pathData="M62.6,40a1.4,1.4 0,1,0 2.8,0a1.4,1.4 0,1,0 -2.8,0z" />
+    <path
+        android:fillColor="#FFC107"
+        android:fillType="evenOdd"
+        android:pathData="M46,36 Q46,20 60,20 Q74,20 74,36z" />
+    <path
+        android:fillColor="#FFA000"
+        android:fillType="evenOdd"
+        android:pathData="M42,36 L78,36 L78,40 L42,40z" />
+    <path
+        android:fillColor="#1E88E5"
+        android:fillType="evenOdd"
+        android:pathData="M80,60 L96,72 L91,78 L76,66z" />
+    <path
+        android:fillColor="#F2B48C"
+        android:fillType="evenOdd"
+        android:pathData="M90,76a4,4 0,1,0 8,0a4,4 0,1,0 -8,0z" />
+    <path
+        android:fillColor="#E53935"
+        android:fillType="evenOdd"
+        android:pathData="M90,86a10,10 0,1,0 20,0a10,10 0,1,0 -20,0zM95,86a5,5 0,1,0 10,0a5,5 0,1,0 -10,0z" />
+    <path
+        android:fillColor="#ECEFF1"
+        android:fillType="evenOdd"
+        android:pathData="M12,44 L36,44 L36,64 L12,64z" />
+    <path
+        android:fillColor="#455A64"
+        android:fillType="evenOdd"
+        android:pathData="M18,50 L21,50 L21,58 L18,58z M27,50 L30,50 L30,58 L27,58z" />
+    <path
+        android:fillColor="#FFC107"
+        android:fillType="evenOdd"
+        android:pathData="M30,10 L38,10 L33,22 L41,22 L26,42 L30,27 L22,27z" />
+</vector>

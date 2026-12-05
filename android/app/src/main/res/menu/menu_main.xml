@@ -1,0 +1,26 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : menu_main.xml
+ Description : Menu d'options (Déconnexion, À propos)
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_notifications"
+        android:title="@string/menu_notifications"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_bookings"
+        android:title="@string/menu_bookings"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="@string/menu_logout"
+        app:showAsAction="never" />
+</menu>

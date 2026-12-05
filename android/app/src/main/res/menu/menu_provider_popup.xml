@@ -1,0 +1,15 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : menu_provider_popup.xml
+ Description : PopupMenu de contact (appeler ou copier le numero de l'interlocuteur)
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_call"
+        android:title="@string/menu_call" />
+    <item
+        android:id="@+id/popup_copy"
+        android:title="@string/menu_copy_phone" />
+</menu>

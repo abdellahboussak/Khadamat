@@ -1,0 +1,14 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : btn_rounded.xml
+ Description : Forme (shape) à coins arrondis pour les boutons
+ Responsable(s) :
+ - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/primary" />
+    <corners android:radius="12dp" />
+</shape>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : KHADAMAT
+ Fichier : file_paths.xml
+ Description : Dossier temporaire ou l'appareil photo ecrit la photo de la carte et le selfie
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<paths>
+    <cache-path name="images" path="images/" />
+</paths>

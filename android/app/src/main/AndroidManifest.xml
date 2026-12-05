@@ -1,0 +1,138 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : AndroidManifest.xml
+ Description : Declaration de l'application, de la permission Internet et des activites
+ Responsable(s) :
+ - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Position : demandee uniquement quand le client touche "Autour de moi" ou le professionnel "Definir ma position". -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!--
+        usesCleartextTraffic : autorise http:// vers le serveur de developpement (10.0.2.2).
+        A passer a false (et utiliser HTTPS) pour la version finale.
+    -->
+    <application
+        android:name=".KhadamatApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Khadamat"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:label="@string/title_login">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:label="@string/register_title"
+            android:parentActivityName=".LoginActivity" />
+
+        <activity
+            android:name=".ServiceSearchActivity"
+            android:exported="false"
+            android:label="@string/title_service_search" />
+
+        <activity
+            android:name=".ProfessionalDetailActivity"
+            android:exported="false"
+            android:label="@string/title_professional_detail"
+            android:parentActivityName=".ServiceSearchActivity" />
+
+        <activity
+            android:name=".ProviderHomeActivity"
+            android:exported="false"
+            android:label="@string/title_provider_home" />
+
+        <activity
+            android:name=".VerificationActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false"
+            android:label="@string/title_verification"
+            android:parentActivityName=".ProviderHomeActivity" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".ServiceEditActivity"
+            android:exported="false"
+            android:label="@string/title_service_edit"
+            android:parentActivityName=".ProviderHomeActivity" />
+
+        <activity
+            android:name=".BookingConfirmationActivity"
+            android:exported="false"
+            android:label="@string/title_booking"
+            android:parentActivityName=".ProviderHomeActivity" />
+
+        <activity
+            android:name=".MyBookingsActivity"
+            android:exported="false"
+            android:label="@string/menu_bookings"
+            android:parentActivityName=".ServiceSearchActivity" />
+
+        <activity
+            android:name=".BookingCreateActivity"
+            android:exported="false"
+            android:label="@string/dialog_request_title"
+            android:parentActivityName=".ProfessionalDetailActivity" />
+
+        <activity
+            android:name=".BookingDetailActivity"
+            android:exported="false"
+            android:label="@string/title_booking_detail" />
+
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false"
+            android:label="@string/menu_notifications" />
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:label="@string/title_profile" />
+
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false"
+            android:label="@string/title_chat"
+            android:parentActivityName=".BookingDetailActivity" />
+
+
+        <!-- Memorise la langue choisie (fr / ar) meme apres redemarrage, sur Android < 13 -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+    </application>
+
+</manifest>

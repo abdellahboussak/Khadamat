@@ -1,0 +1,95 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : activity_service_edit.xml
+ Description : Formulaire de creation d'un service (categorie, titre, prix, duree)
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_category"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp" />
+
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:layout_marginTop="10dp"
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_service_title"
+            android:inputType="textCapSentences"
+            android:textColor="@color/text_primary" />
+
+        <EditText
+            android:layout_marginTop="10dp"
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_service_desc"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="2"
+            android:textColor="@color/text_primary" />
+
+        <EditText
+            android:layout_marginTop="10dp"
+            android:id="@+id/etPriceMin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_price_min"
+            android:inputType="numberDecimal"
+            android:textColor="@color/text_primary" />
+
+        <EditText
+            android:layout_marginTop="10dp"
+            android:id="@+id/etPriceMax"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_price_max"
+            android:inputType="numberDecimal"
+            android:textColor="@color/text_primary" />
+
+        <EditText
+            android:layout_marginTop="10dp"
+            android:id="@+id/etDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_duration"
+            android:inputType="number"
+            android:text="@string/default_duration"
+            android:textColor="@color/text_primary" />
+
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/btn_save"
+            android:textColor="@color/white" />
+    </LinearLayout>
+</ScrollView>

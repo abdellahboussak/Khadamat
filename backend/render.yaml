@@ -1,0 +1,23 @@
+# Projet : KHADAMAT
+# Fichier : render.yaml
+# Description : Plan de deploiement Render (service web gratuit + variables d'environnement)
+# Responsable(s) :
+# - BOUSSAK Abdellah
+services:
+  - type: web
+    name: khadamat-api
+    runtime: docker
+    plan: free
+    envVars:
+      - key: DB_URL
+        sync: false          # a saisir dans Render (voir HEBERGEMENT_GRATUIT.md)
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CIN_ENCRYPTION_KEY
+        generateValue: true
+      - key: SEED_DEMO
+        value: "true"

@@ -1,0 +1,22 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : dialog_input.xml
+ Description : Contenu d'une boite de dialogue avec un champ de saisie (prix, PIN, motif, CIN)
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+    <EditText
+            android:layout_marginTop="10dp"
+        android:id="@+id/etInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_primary" />
+</LinearLayout>

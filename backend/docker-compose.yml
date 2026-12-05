@@ -1,0 +1,19 @@
+# Projet : KHADAMAT
+# Fichier : docker-compose.yml
+# Description : MySQL 8 local pour le developpement (optionnel si MySQL est deja installe)
+# Responsable(s) :
+# - BOUSSAK Abdellah
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: khadamat-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: khadamat
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    ports:
+      - "3306:3306"
+    volumes:
+      - khadamat-data:/var/lib/mysql
+volumes:
+  khadamat-data:

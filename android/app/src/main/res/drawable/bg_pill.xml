@@ -1,0 +1,13 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : bg_pill.xml
+ Description : Forme : etiquette arrondie (couleur appliquee par le code)
+ Responsable(s) :
+ -  - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/primary" />
+    <corners android:radius="20dp" />
+</shape>

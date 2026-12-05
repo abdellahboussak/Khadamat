@@ -1,0 +1,18 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : bg_hero.xml
+ Description : Forme : bandeau d'en-tete degrade vert a coins bas arrondis
+ Responsable(s) :
+ -  - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:endColor="@color/primary"
+        android:startColor="@color/primary_dark" />
+    <corners
+        android:bottomLeftRadius="28dp"
+        android:bottomRightRadius="28dp" />
+</shape>

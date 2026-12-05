@@ -1,0 +1,10 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : bg_icon_circle_red.xml
+ Description : Pastille ronde rouge clair pour la deconnexion
+ Responsable(s) :
+ - EL OUALI Ahmed
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/error_light" />
+</shape>

@@ -1,0 +1,13 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : bg_bubble.xml
+ Description : Forme : bulle de message (couleur appliquee par le code)
+ Responsable(s) :
+ -  - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/white" />
+    <corners android:radius="18dp" />
+</shape>

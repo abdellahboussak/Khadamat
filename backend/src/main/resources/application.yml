@@ -1,0 +1,60 @@
+# Projet : KHADAMAT
+# Fichier : application.yml
+# Description : Configuration commune du backend (les secrets viennent des variables d'environnement)
+# Responsable(s) :
+# - BOUSSAK Abdellah
+spring:
+  application:
+    name: khadamat-api
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:5}   # les bases gratuites limitent le nombre de connexions
+      minimum-idle: 1
+      connection-timeout: 30000
+  servlet:
+    multipart:
+      max-file-size: 3MB        # photo de la carte et selfie (verification des professionnels)
+      max-request-size: 7MB
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none          # le schema est gere uniquement par Flyway
+  flyway:
+    enabled: ${FLYWAY_ENABLED:true}   # false seulement si le schema est cree a la main (docs/schema_complet.sql)
+    locations: classpath:db/migration
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration
+
+server:
+  port: ${PORT:8080}      # Render fournit le port dans la variable PORT
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+khadamat:
+  seed:
+    demo: ${SEED_DEMO:false}          # true : cree les comptes et professionnels de demonstration
+  security:
+    cin-key: ${CIN_ENCRYPTION_KEY}      # 16 caracteres minimum, jamais dans Git
+  jobs:
+    enabled: true
+    expiry-delay-ms: 600000
+  jwt:
+    secret: ${JWT_SECRET}          # 32 caracteres minimum
+    access-ttl-minutes: 30
+    refresh-ttl-days: 7
+  auth:
+    max-failed-attempts: 5
+    lock-minutes: 15
+    reset-token-minutes: 30
+    log-reset-token: false         # true uniquement en dev

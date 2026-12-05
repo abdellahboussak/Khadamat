@@ -1,0 +1,18 @@
+<!--
+ Projet : KHADAMAT
+ Fichier : ic_launcher_foreground.xml
+ Description : Icône vectorielle (maison) de l'application
+ Responsable(s) :
+ - BOUSSAK Abderrahman
+ - BOUSSAK Abdellah
+ - EL OUALI Ahmed
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,32 L30,54 L38,54 L38,76 L70,76 L70,54 L78,54 Z" />
+</vector>
